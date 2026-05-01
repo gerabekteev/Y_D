@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Универсальный загрузчик видео</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Скачать видео</h1>
+        <p class="subtitle">YouTube, TikTok, Instagram и другие</p>
+        
+        <div class="input-group">
+            <input type="text" id="video-url" placeholder="Вставьте ссылку на видео..." autocomplete="off">
+            <button id="fetch-btn">Найти</button>
+        </div>
+        
+        <div id="loader" class="hidden">
+            <div class="spinner"></div>
+            <p>Получаем информацию...</p>
+        </div>
+
+        <div id="error-message" class="hidden error"></div>
+
+        <div id="video-info" class="hidden">
+            <img id="video-thumbnail" src="" alt="Обложка видео">
+            <h2 id="video-title">Название видео</h2>
+            
+            <div class="download-section">
+                <label for="quality-select">Выберите качество:</label>
+                <select id="quality-select">
+                    <!-- Options will be populated here -->
+                </select>
+                <button id="download-btn">Скачать</button>
+            </div>
+            
+            <div id="download-loader" class="hidden">
+                <div class="spinner"></div>
+                <p>Загрузка файла...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

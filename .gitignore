@@ -1,0 +1,17 @@
+# Environments
+venv/
+env/
+.env
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary downloads
+downloads/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
